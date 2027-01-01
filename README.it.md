@@ -56,6 +56,13 @@ Qui non ci sono chiavi, certificati o file di Apple o Renault.
 
 Se questo progetto ti è utile, puoi [offrirmi un caffè su Ko-fi](https://ko-fi.com/alex2610).
 
+La parte CarPlay deve molto ai progetti elencati in [NOTICE.md](NOTICE.md). Puoi sostenere direttamente alcuni dei loro autori:
+
+- **Lasse Heitgres**, autore di [LIVI](https://github.com/f-io/LIVI): [GitHub Sponsors](https://github.com/sponsors/f-io) o [PayPal](https://paypal.me/fiodev)
+- **zukica**, autore di [Entrynav2-wired-carplay-no-wifi-port](https://github.com/zukica/Entrynav2-wired-carplay-no-wifi-port): [Ko-fi](https://ko-fi.com/zukica)
+
+Non partecipano a questo progetto.
+
 ## Origine e licenza
 
 Nasce da [window-ce-mips-carplay-starter](https://github.com/Alex2610/window-ce-mips-carplay-starter), fork dell'[originale di cluth17](https://github.com/cluth17/window-ce-mips-carplay-starter). Licenza [GPL 3.0](LICENSE) (`GPL-3.0-only`). Le parti che vengono dal progetto d'origine erano e restano disponibili anche sotto [MIT](LICENSES/MIT.txt). `aa/tls` contiene parti di [Mbed TLS](https://github.com/Mbed-TLS/mbedtls), con la loro [licenza](aa/tls/LICENSE).
