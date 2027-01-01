@@ -52,6 +52,10 @@ There are no keys, certificates or files of Apple's or Renault's in here.
 | `decoder/` | The H.264 decoder |
 | `build.sh`, `tools/`, `include/`, `ordinals/` | Compiler, emulator and declarations for Windows CE ([documentation](docs/STARTER.md)) |
 
+## ☕ Support the project
+
+If this project is useful to you, you can [buy me a coffee on Ko-fi](https://ko-fi.com/alex2610).
+
 ## Origin and licence
 
 Based on [window-ce-mips-carplay-starter](https://github.com/Alex2610/window-ce-mips-carplay-starter), a fork of the [original by cluth17](https://github.com/cluth17/window-ce-mips-carplay-starter). Licence: [GPL 3.0](LICENSE) (`GPL-3.0-only`). The parts that come from the original project were and still are available under [MIT](LICENSES/MIT.txt) too. `aa/tls` contains parts of [Mbed TLS](https://github.com/Mbed-TLS/mbedtls) under their [licence](aa/tls/LICENSE).
