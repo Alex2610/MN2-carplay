@@ -61,7 +61,9 @@ La parte CarPlay deve molto ai progetti elencati in [NOTICE.md](NOTICE.md). Puoi
 - **Lasse Heitgres**, autore di [LIVI](https://github.com/f-io/LIVI): [GitHub Sponsors](https://github.com/sponsors/f-io) o [PayPal](https://paypal.me/fiodev)
 - **zukica**, autore di [Entrynav2-wired-carplay-no-wifi-port](https://github.com/zukica/Entrynav2-wired-carplay-no-wifi-port): [Ko-fi](https://ko-fi.com/zukica)
 
-Non partecipano a questo progetto.
+Compilatore, emulatore e decoder vengono da [window-ce-mips-carplay-starter](https://github.com/cluth17/window-ce-mips-carplay-starter) di [cluth17](https://github.com/cluth17). Non abbiamo trovato un link pubblico per donazioni a cluth17 o agli altri autori elencati in NOTICE.md. Puoi comunque sostenerli con una stella o un contributo ai loro progetti. Se conosci un link, apri una segnalazione e lo aggiungeremo qui.
+
+Nessuno di questi autori partecipa a questo progetto.
 
 ## Origine e licenza
 
