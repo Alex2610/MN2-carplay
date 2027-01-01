@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_net.h: the smallest network that an iPhone needs over its USB network function: NCM blocks, Ethernet, IPv6 with link-local addresses, neighbour discovery, and TCP connections that
  * the iPhone opens. Plain C, one thread, also runs on a computer (cp/test). Nothing is routed anywhere, and only the iPhone is at the other end. */
 #ifndef CP_NET_H

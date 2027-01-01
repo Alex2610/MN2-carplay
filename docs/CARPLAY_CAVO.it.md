@@ -46,7 +46,7 @@ Il diario dell'iPhone viene letto solo se manca il suono. Per averlo dall'inizio
 
 Provare al computer: `python3 cp/test/test_air.py` e `python3 cp/test/test_auth.py`.
 
-Il protocollo è stato capito leggendo ricevitori liberi sotto GPL 3 (fra cui entry-carplay, LIVI, DiPlay). Il codice qui dentro è scritto da zero e resta MIT; Ed25519 e X25519 seguono TweetNaCl, di pubblico dominio.
+La parte CarPlay è stata scritta dopo aver letto i sorgenti di ricevitori liberi sotto GPL 3, elencati in NOTICE.md, ed è sotto GPL 3. Ed25519 e X25519 seguono TweetNaCl, di pubblico dominio.
 
 # CarPlay via cavo: prove con `cp_probe` (versione 3)
 

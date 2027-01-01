@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_mfi.h: Apple's authentication chip (2.0B, 2.0C) on the unit's I2C bus, through the unit's own driver I2CBus.dll (I2C1:).
  * The driver, from its code (software 9.1.3): code 2 writes, code 1 reads. Both take 12 bytes: address (7 bits), register, 2 free bytes, pointer, length. For writing they are the
  * input, for reading the output. Reading is: address, register, stop, address, data, which is what the chip wants. A chip that sleeps does not answer: TRUE only when it did.

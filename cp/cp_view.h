@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_view.h: the window, the pictures and the finger. The decoder has a thread of its own below the one that talks to the iPhone; the window belongs to the main thread.
  * Nothing in here writes into the report: the thread that talks to the iPhone does that. Most of it is as in aa/app.c */
 #ifndef CP_VIEW_H

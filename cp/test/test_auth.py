@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Runs the real cp_auth.exe and cpdrv.dll (MIPS) against an imitated USBware, Apple chip and iPhone: pairing, TLS (OpenSSL plays the iPhone), iAP2, authentication.
 python3 cp/test/test_auth.py   (needs openssl, gcc, python cryptography). The keys are made for this test. How a real iPhone answers is not known before the car."""
 import base64, hashlib, os, plistlib, shutil, ssl, struct, subprocess, sys, tempfile, warnings

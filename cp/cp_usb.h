@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_usb.h: reads the configurations of an iPhone. Plain C, also runs on a computer (cp/test).
  * After the vendor request c0/52 with index 4 an unlocked iPhone offers one configuration for CarPlay over the cable. It is known by its interfaces, not by its number:
  * ff/fe/02 usbmux, 02/0d standard CDC-NCM with its data interface 0a, ff/fd/01 Apple's own Ethernet. The car stays the USB host all the time. */

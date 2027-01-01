@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_pair.h: what a computer shows an iPhone to be trusted. A root certificate of our own, one for "the computer" and one for the iPhone's public key, both signed by the root,
  * and two names. The root and its key are also our identity for TLS afterwards. All of it is made on the unit; the file with it (cp_pair.bin) contains a PRIVATE KEY that opens
  * this iPhone to whoever has it: never share it. Shape of the certificates: version 3, serial number 0, empty names, RSA 2048, SHA-256, ten years. */

@@ -54,8 +54,8 @@ Qui non ci sono chiavi, certificati o file di Apple o Renault.
 
 ## Origine e licenza
 
-Nasce da [window-ce-mips-carplay-starter](https://github.com/Alex2610/window-ce-mips-carplay-starter), fork dell'[originale di cluth17](https://github.com/cluth17/window-ce-mips-carplay-starter). Licenza [MIT](LICENSE). `aa/tls` contiene parti di [Mbed TLS](https://github.com/Mbed-TLS/mbedtls), con la loro [licenza](aa/tls/LICENSE).
+Nasce da [window-ce-mips-carplay-starter](https://github.com/Alex2610/window-ce-mips-carplay-starter), fork dell'[originale di cluth17](https://github.com/cluth17/window-ce-mips-carplay-starter). Licenza [GPL 3.0](LICENSE) (`GPL-3.0-only`). Le parti che vengono dal progetto d'origine erano e restano disponibili anche sotto [MIT](LICENSES/MIT.txt). `aa/tls` contiene parti di [Mbed TLS](https://github.com/Mbed-TLS/mbedtls), con la loro [licenza](aa/tls/LICENSE).
 
-Il protocollo è stato capito leggendo ricevitori liberi sotto GPL 3, fra cui entry-carplay, LIVI, cars, AllPlay e DiPlay. Il loro codice non è stato copiato. Ed25519 e X25519 seguono TweetNaCl, di pubblico dominio.
+La parte CarPlay è stata scritta dopo aver letto i sorgenti di ricevitori liberi sotto GPL 3: sono elencati, con i loro autori, in [NOTICE.md](NOTICE.md). Ed25519 e X25519 seguono TweetNaCl, di pubblico dominio.
 
 CarPlay, iPhone e Siri sono marchi di Apple Inc. Questo progetto non ha nulla a che fare con Apple o Renault.

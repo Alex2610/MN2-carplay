@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-only
 """air_phone.py: the iPhone's side of AirPlay as far as the tests need it, calculated with other libraries than the program's."""
 import hashlib, hmac, os, plistlib, struct
 from cryptography.hazmat.primitives.asymmetric import ed25519, x25519

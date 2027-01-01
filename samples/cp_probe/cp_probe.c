@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_probe: first test for CarPlay over the cable. Asks an iPhone which USB configurations it has, before and after the request for the CarPlay one, and notes then chooses that one, opens usbmux
  * (Apple's channel for everything that follows), asks lockdown for model and iOS version, and listens whether the network function sends something. No pictures, no pairing, no certificate. Also lists the unit's I2C drivers from the registry (the way to Apple's authentication chip); the bus itself is not touched */
 #include "wince.h"

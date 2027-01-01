@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_iap2.h: iAP2, Apple's protocol for accessories, over the service com.apple.carkit.service. Plain C, also runs on a computer (cp/test).
  * Link: ff 5a, length, control (80 SYN, 40 ACK, 10 reset), number, last number received, session, checksum; then the content and its checksum. Over a cable the car begins:
  * the six bytes ff 55 02 00 ee 10 and at once its SYN, again every half second until the iPhone's comes.

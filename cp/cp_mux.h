@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_mux.h: usbmux version 2 from the computer's side, and the messages of lockdown (port 62078). Plain C, also runs on a computer (cp/test).
  * usbmux: 16 bytes in front of everything, big endian: protocol, length of all of it, magic, number of the message, number of the last one received. Protocol 6 is TCP with
  * a normal header of 20 bytes, without checksum and without repetitions. lockdown: 4 bytes length, then a property list as XML.

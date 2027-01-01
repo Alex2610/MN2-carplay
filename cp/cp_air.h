@@ -1,7 +1,8 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_air.h: the part of AirPlay that CarPlay speaks to a car. Plain C over callbacks, one thread, also runs on a computer (cp/test/test_air.py).
  *   control connection: RTSP. /pair-setup (SRP-6a, 3072 bits, SHA-512, PIN 3939), /pair-verify (X25519, Ed25519), from then on encrypted (ChaCha20-Poly1305), /auth-setup (the
  *   Apple chip signs), /info (what this screen is), SETUP, RECORD. Event connection: our commands (touches). Video connection: H.264. Timing: UDP.
- * Written from what open receivers have found out about the protocol; none of their code is in here. Sound: RTP over UDP, every packet sealed. The car's microphone goes the other way in the same kind of packets. */
+ * Written after reading open receivers under GPL 3, see NOTICE.md. Sound: RTP over UDP, every packet sealed. The car's microphone goes the other way in the same kind of packets. */
 #ifndef CP_AIR_H
 #define CP_AIR_H
 #include <string.h>

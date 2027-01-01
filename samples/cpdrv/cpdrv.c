@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cpdrv: USB driver for a first look at an iPhone, on a MediaNav Evolution (software 9.1.3) with the Jungo USBware stack. Stream driver CPD1: and class driver "cpd".
  *
  * How USBware 9.1.3 gives a new device away: every class driver is asked about the whole device first, the highest number wins. Its iPod driver "jipod" answers 16 for Apple's

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_sound.h: the iPhone's sound into the speakers, with waveOut as in aa/app.c. The unit plays what Windows CE plays while its source is "Bluetooth" (aa/source.h).
  * 0: main sound (music, Siri, calls), 1: spoken directions, which lie above the music. All in the thread that talks to the iPhone */
 #ifndef CP_SOUND_H

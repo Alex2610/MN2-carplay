@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* air_host.c: the receiver of cp_air.h as a library for cp/test/test_air.py */
 #include <stdlib.h>
 #include <stdio.h>

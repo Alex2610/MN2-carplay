@@ -1,3 +1,5 @@
+> Documentation of the original project. MN2-carplay as a whole is under [GPL 3.0](../LICENSE).
+
 # Windows CE on MIPS: a starting point
 
 *[Italiano](STARTER.it.md)*
@@ -94,4 +96,4 @@ The decoder gives the same pictures as ffmpeg, bit for bit. `decoder/test.sh` ch
 - Emulation: [Unicorn](https://www.unicorn-engine.org).
 - Most of the code was written by Claude, Anthropic's AI, and tried out by a human in a parked car.
 
-MIT license, see [LICENSE](../LICENSE). No warranty: you do this to your own device at your own risk. Windows, CarPlay, Hyundai and the other names belong to their owners, who have nothing to do with this project.
+MIT license, see [LICENSE](../LICENSES/MIT.txt). No warranty: you do this to your own device at your own risk. Windows, CarPlay, Hyundai and the other names belong to their owners, who have nothing to do with this project.

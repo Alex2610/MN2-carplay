@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_mike.h: the car's microphone for Siri and for calls over CarPlay. Sound input 1 delivers it only while the unit has it switched on, and one message does that (aa/source.h; found
  * with samples/aa_mic, as in aa/app.c of version 24). During a Bluetooth call nothing is touched. A thread of its own hears, the one that talks to the iPhone sends */
 #ifndef CP_MIKE_H

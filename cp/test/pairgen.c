@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* makes an identity with cp_pair.h on a computer and writes what the test looks at. pairgen FOLDER [FILE with the iPhone's key in base64] */
 #include <stdio.h>
 #include <stdlib.h>

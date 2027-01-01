@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_log.h: what the iPhone itself writes down about CarPlay while the test runs (service com.apple.syslog_relay, needs the trust only). Plain C, also runs on a computer (cp/test).
  * Keeps the lines of the programs that have to do with CarPlay, accessories and the USB network, and takes out what could belong to a person or a device: the iPhone's name, addresses, long
  * numbers, identifiers, texts with @. The name of the iPhone at the beginning of every line is never kept. */

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_car.h: the network function of the driver, cp_net.h on top of it, and the message that invites the iPhone. Part of cp_flow.h */
 static CpNet net_; static int net_on; static u32 asked_at, asked_n, net_t0; static u32 net_rc = 0xffffffffu, net_ok_at, net_t;
 static int n_send(void *u, const u8 *d, unsigned n) {                             /* until the first block has gone out: short attempts, the iPhone does not listen from the beginning */

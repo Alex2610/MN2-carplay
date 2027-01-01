@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_play.h: puts cp_air.h (AirPlay) onto cp_net.h (network), cp_mfi.h (the chip) and cp_view.h (screen and finger). Part of cp_flow.h, all in the thread that talks to the iPhone */
 static CpAir air; static int c_ctl = -1, c_ev = -1, c_vid = -1; static u32 play_gone, said_n, key_at, key_n, sent_f;
 static int a_send(void *u, int ch, const u8 *d, unsigned n) { int i = ch ? c_ev : c_ctl; return i < 0 ? -1 : cpn_write(&net_, net_.c + i, d, n); }

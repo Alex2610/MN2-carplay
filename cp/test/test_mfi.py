@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Runs the real mfi_sign.exe (MIPS) against an imitated chip with a key made for this test.  python3 cp/test/test_mfi.py (needs openssl)"""
 import os, shutil, struct, subprocess, sys, tempfile
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../.."))

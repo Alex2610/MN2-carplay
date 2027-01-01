@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Runs the real cp_probe.exe and cpdrv.dll (MIPS) against an imitated USBware and an imitated iPhone.  python3 cp/test/test.py
 USBware's code is not in here: only the first instructions that cpdrv.dll compares, taken from its source. What this cannot show is how the real USBware behaves."""
 import os, re, shutil, struct, subprocess, sys, tempfile

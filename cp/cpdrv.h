@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cpdrv.h: what cpdrv.dll (device CPD1:) understands. First step towards CarPlay over the cable: it asks an iPhone questions, chooses its CarPlay configuration and opens the usbmux and network pipes. All numbers are 32 bit */
 #ifndef CPDRV_H
 #define CPDRV_H

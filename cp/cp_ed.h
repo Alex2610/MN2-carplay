@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_ed.h: Ed25519 (public key of a seed, signing, checking) and X25519. After TweetNaCl (public domain: Bernstein, van Gastel, Janssen, Lange, Schwabe, Smetsers), SHA-512 from Mbed TLS */
 #ifndef CP_ED_H
 #define CP_ED_H

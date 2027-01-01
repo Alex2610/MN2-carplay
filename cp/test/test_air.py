@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """test_air.py: tests the AirPlay receiver (cp/cp_air.h) on the computer, against an iPhone made of other libraries.
 python3 cp/test/test_air.py   (needs gcc, python cryptography)"""
 import ctypes as C, hashlib, os, plistlib, random, struct, subprocess, sys, tempfile

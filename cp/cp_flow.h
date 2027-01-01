@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* cp_flow.h: from usbmux to the iPhone's verdict about the Apple chip. Included by cp_probe.c for cp_auth.
  *   lockdown: pairing ("Trust"), session with TLS, the service com.apple.carkit.service; in it iAP2: who we are, certificate and signature of the chip */
 #include "aa_tls.h"

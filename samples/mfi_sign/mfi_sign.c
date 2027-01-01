@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: GPL-3.0-only */
 /* mfi_sign: does the unit's Apple chip sign, and does the signature belong to its certificate? That is what an iPhone will want to see. Without any phone.
  * Neither certificate nor signature are written into the report. */
 #include "wince.h"
