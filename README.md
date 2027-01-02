@@ -2,6 +2,9 @@
 
 *[Italiano](README.it.md)*
 
+> [!IMPORTANT]
+> **Development continues in [MN2-auto](https://github.com/Alex2610/mn2-auto).** There CarPlay and Android Auto are one program with an installer, in English and Italian. It starts by itself when you connect the phone. This repository stays at version 11 of CarPlay alone: to use it in a car, take MN2-auto.
+
 A CarPlay receiver for a factory head unit without CarPlay: Renault MediaNav Evolution, software 9.1.3, Windows CE 6 on MIPS, 800×480 screen. No dongle: the iPhone connects to the USB port with its cable, and the Apple chip that is already in the unit answers for it.
 
 **Experimental, and tried in one car only** (Clio IV) with one iPhone (16 Pro, iOS 26.6.2). It works with version 9.1.3 only: if it finds other USB software it stops before it touches anything.
